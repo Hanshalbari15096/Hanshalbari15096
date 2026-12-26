@@ -37,7 +37,6 @@ I gravitate toward hard problems with a human payoff — a RAG assistant that ci
 | **IP-SAKTI** | Multilingual RAG for Ayurveda IPR & biopiracy defense | `FastAPI` `ChromaDB` `BM25` `Bhashini` | [Repo ↗](https://github.com/Hanshalbari15096/ip-sakti-ayurveda-rag) |
 | **IndicGov** | Civic copilot that turns dense government notices into plain vernacular | `AWS Bedrock` `FastAPI` `React` | [Repo ↗](https://github.com/Hanshalbari15096/indicgov) |
 | **Soberly** | Offline-first recovery & sobriety companion | `Flutter` `Drift` `Riverpod` | [Repo ↗](https://github.com/Hanshalbari15096/Soberly) |
-| **Spend-it-Right** | Evidence-backed spending planner for a ₹10,00,000 creator brief | `LightGBM` `PuLP` `FastAPI` | [Repo ↗](https://github.com/Hanshalbari15096/Spend-it-Right) · [Live ↗](https://spend-it-right-eta.vercel.app) |
 
 Also in the lab — [gemini-csv-cleaner](https://github.com/Hanshalbari15096/gemini-csv-cleaner), [UXpocalypseOS](https://github.com/Hanshalbari15096/UXpocalypse), and a shelf of small CLI tools.
 
