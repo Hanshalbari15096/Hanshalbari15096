@@ -70,7 +70,7 @@ Same grid as the portfolio: ink `#0A0A0A`, paper `#F3EFE6`, one crimson mark `#D
 
 - **portfolio** → [hanshalbari.dev](https://hanshalbari.dev)
 - **email** → [hanshalbari15096@gmail.com](mailto:hanshalbari15096@gmail.com)
-- **linkedin** → [in/hanshalbari](https://linkedin.com/in/hanshalbari)
+- **linkedin** → [in/hanshalbari](https://www.linkedin.com/in/hanshal-bari-b19313373/)
 - open to research internships, collaborations, and problems worth losing sleep over.
 
 ---
