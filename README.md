@@ -1,8 +1,8 @@
 <a href="https://hanshalbari.dev">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset=".github/assets/header-light.svg" />
-    <img alt="Hanshal Bari — AI & Full-Stack Engineer" src=".github/assets/header-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/header-2026-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/header-2026-light.png" />
+    <img alt="Hanshal Bari — AI & Full-Stack Engineer" src=".github/assets/header-2026-light.png" width="100%" />
   </picture>
 </a>
 
